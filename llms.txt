@@ -1,0 +1,25 @@
+# Dark-state fluorescence
+
+How much light escapes a dark ensemble when some atoms disappear?
+
+Averaging over the missing sites lets us replace any dark input by a simple collection of
+singlets and ground-state atoms. Each broken pair leaves a maximally mixed spin. Adding
+the angular momenta of these spins gives the entire count distribution.
+
+The loss is instantaneous. The surviving atoms have a single common lowering channel,
+with no drive. A separate large-subspace result concerns access to the emitted field
+alone. It makes no recovery guarantee for the erased atoms.
+
+- [Overview and result](README.md)
+- [Assumptions and example](science/README.md)
+- [The exact count distribution after loss](science/counts.md)
+- [From a geometric tail to a half-normal law](science/crossover.md)
+- [When even the radiation field forgets the encoded state](science/radiation.md)
+- [Thirty questions, dependencies and background reading](learning/README.md)
+- [Prior work and comparisons](references/README.md)
+- [Bibliographic entries](references/bibliography.bib)
+- [Reproduction and numerical tolerances](verification/README.md)
+- [Executable checks](verification/check.py)
+
+Diagonalize the surviving spins for every loss location on small, randomly prepared dark
+states.
