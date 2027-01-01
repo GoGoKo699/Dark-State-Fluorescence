@@ -233,3 +233,13 @@ positions and retain the field-only restriction.
 Builds on M22, M26, M29 · [Model and result](../science/README.md)
 
 [Reproduce the checks](../verification/README.md) · [Project overview](../README.md)
+
+<a name="last-photon"></a>
+
+## When does the last photon arrive?
+
+For a spin-one survivor at the top of its ladder, which decay rate sets the width of the last waiting time? Compare the result with a detector assuming two independent excited atoms.
+
+**Solution.** The top and middle states both jump at rate 2γ. The total time has mean 1/γ. Independent atoms would wait at rates 2γ and γ, giving mean 3/(2γ). A count of two photons alone cannot select the timing model.
+
+[Full argument](../science/last-photon.md) · [Check the calculation](../verification/check_last_photon.py)

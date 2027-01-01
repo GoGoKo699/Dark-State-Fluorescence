@@ -23,3 +23,7 @@ alone. It makes no recovery guarantee for the erased atoms.
 
 Diagonalize the surviving spins for every loss location on small, randomly prepared dark
 states.
+
+When does the last photon arrive?
+At half filling after loss of a fixed fraction, the last photon arrives on a random logarithmic time scale set by the residual spin and its centered waiting time has Gumbel fluctuations.
+Read science/last-photon.md for the proof, learning/README.md for the exercise and verification/README.md for the check.
