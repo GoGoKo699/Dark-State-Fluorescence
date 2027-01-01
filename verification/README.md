@@ -32,3 +32,9 @@ guarantee uses a separate analytic concentration proof.
 The [proof](../science/README.md) gives the full validity conditions.
 
 [Project overview](../README.md) · [Learning map](../learning/README.md)
+
+## When does the last photon arrive?
+
+[Proof](../science/last-photon.md)
+
+Run `python3 verification/check_last_photon.py` from the repository root using Python 3.10 or later. The test sums exact angular momentum multiplicities, checks the four-atom conditional mean and compares the two formulas for mean extinction time on every active ladder through size 24. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

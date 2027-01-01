@@ -48,3 +48,7 @@ See [how to reproduce the example checks](../verification/README.md), the
 [learning map](../learning/README.md) and [related work](../references/README.md).
 
 [Project overview](../README.md)
+
+## [When does the last photon arrive?](last-photon.md)
+
+At half filling after loss of a fixed fraction, the last photon arrives on a random logarithmic time scale set by the residual spin and its centered waiting time has Gumbel fluctuations.

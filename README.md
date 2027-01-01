@@ -48,6 +48,12 @@ python3 verification/check.py
 
 See the [verification guide](verification/README.md) for the comparison and its limits.
 
+## When does the last photon arrive?
+
+At half filling after loss of a fixed fraction, the last photon arrives on a random logarithmic time scale set by the residual spin and its centered waiting time has Gumbel fluctuations.
+
+[Derivation and scope](science/last-photon.md) · [Worked example](learning/README.md#last-photon) · [Finite check](verification/check_last_photon.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
